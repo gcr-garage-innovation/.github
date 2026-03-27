@@ -1,0 +1,50 @@
+name: "🧪 Hackathon 选题 / Hackathon Topic"
+description: "提交 Hackathon 项目选题 / Submit a hackathon project topic"
+labels: ["hackathon", "idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🧪 Hackathon 选题提交 / Hackathon Topic Submission
+        为即将到来的 Hackathon 提交你的项目选题！
+        Submit your project topic for the upcoming Hackathon!
+  - type: input
+    id: project-name
+    attributes:
+      label: "项目名称 / Project Name"
+      placeholder: "例如: 智能排班助手 / e.g. Smart Scheduling Assistant"
+    validations:
+      required: true
+  - type: textarea
+    id: pitch
+    attributes:
+      label: "🎯 一句话概述 / Elevator Pitch"
+      placeholder: "我们正在构建...用来解决...的问题 / We are building... to solve..."
+    validations:
+      required: true
+  - type: textarea
+    id: problem-solution
+    attributes:
+      label: "❓ Problem & 💡 Solution"
+      placeholder: "问题是什么？你打算怎么解决？/ What's the problem? How will you solve it?"
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: "🏁 赛道 / Track"
+      options:
+        - "AI / ML"
+        - "Full-Stack"
+        - "Data / Analytics"
+        - "Design / UX"
+        - "综合 / General"
+    validations:
+      required: true
+  - type: input
+    id: team-size
+    attributes:
+      label: "👥 期望团队人数 / Expected Team Size"
+      placeholder: "2-5"
+    validations:
+      required: false

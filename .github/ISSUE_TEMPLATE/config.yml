@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "💡 在 Discussions 中分享想法 / Share ideas in Discussions"
+    url: https://github.com/gcr-garage-innovation/innovation-playbook/discussions/categories/ideas
+    about: "还不确定要做什么？先在 Discussions 中讨论！/ Not sure what to build? Discuss in our community first!"
+  - name: "📖 查看 Innovation Playbook"
+    url: https://gcr-garage-innovation.github.io/innovation-playbook/
+    about: "了解如何参与创新、创建项目、使用模板 / Learn how to participate, create projects, and use templates"

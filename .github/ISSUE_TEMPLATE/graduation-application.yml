@@ -1,0 +1,46 @@
+name: "🎓 Graduation 申请 / Graduation Application"
+description: "申请项目毕业进入正式产品线 / Apply for project graduation"
+labels: ["graduation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🎓 Graduation 申请 / Graduation Application
+        恭喜你的项目走到了这一步！请填写以下信息进行毕业评估。
+        Congratulations on reaching this milestone! Please fill in the details below for graduation review.
+  - type: input
+    id: project-repo
+    attributes:
+      label: "📦 项目 Repo 链接 / Project Repo URL"
+      placeholder: "https://github.com/gcr-garage-innovation/your-project"
+    validations:
+      required: true
+  - type: textarea
+    id: business-value
+    attributes:
+      label: "💰 业务价值 / Business Value"
+      description: "明确描述项目的业务价值 / Clearly describe the business value"
+      placeholder: "节省了多少时间？服务了多少用户？/ How much time saved? How many users served?"
+    validations:
+      required: true
+  - type: textarea
+    id: usage
+    attributes:
+      label: "📊 使用情况 / Usage"
+      description: "当前的使用场景和用户数 / Current use cases and user count"
+    validations:
+      required: true
+  - type: textarea
+    id: maintenance
+    attributes:
+      label: "🔧 维护计划 / Maintenance Plan"
+      description: "谁负责长期维护？需要什么资源？/ Who will maintain long-term? What resources are needed?"
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: "👤 项目负责人 / Project Owner"
+      placeholder: "@username"
+    validations:
+      required: true

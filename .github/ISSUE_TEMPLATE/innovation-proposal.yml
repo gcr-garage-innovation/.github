@@ -1,0 +1,53 @@
+name: "🆕 创新项目提案 / Innovation Proposal"
+description: "提交一个新的创新想法 / Submit a new innovation idea"
+labels: ["idea", "proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🚀 感谢你提交创新提案！/ Thanks for submitting an innovation proposal!
+        请填写以下信息。不需要完美，一个初步想法就够了。
+        Please fill in the following. No need to be perfect — an initial idea is enough.
+  - type: input
+    id: project-name
+    attributes:
+      label: "项目名称 / Project Name"
+      placeholder: "例如: AI 会议总结工具 / e.g. AI Meeting Summary Tool"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "❓ Problem / 你想解决什么问题？"
+      description: "用 2-3 句话描述问题 / Describe the problem in 2-3 sentences"
+      placeholder: "谁遇到了什么问题？影响有多大？/ Who faces this problem? What's the impact?"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "💡 Idea / 你的解决思路"
+      description: "初步方案即可 / Initial approach is fine"
+      placeholder: "你打算用什么方法或技术来解决？/ What approach or technology will you use?"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "🏷️ 项目类型 / Category"
+      options:
+        - "AI / ML"
+        - "自动化 / Automation"
+        - "内部工具 / Internal Tool"
+        - "流程优化 / Process Improvement"
+        - "其他 / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: team
+    attributes:
+      label: "👥 团队 / Team (optional)"
+      description: "已有团队成员？或者你在寻找协作者？/ Already have team members? Or looking for collaborators?"
+      placeholder: "@username1, @username2 或 '寻找协作者 / Looking for collaborators'"
+    validations:
+      required: false
